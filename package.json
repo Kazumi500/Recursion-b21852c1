@@ -1,0 +1,25 @@
+{
+  "name": "recursion-b21852c1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kazumi500/Recursion-b21852c1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Kazumi500/Recursion-b21852c1/issues"
+  },
+  "homepage": "https://github.com/Kazumi500/Recursion-b21852c1#readme",
+  "devDependencies": {
+    "@babel/core": "^8.0.1",
+    "@babel/preset-env": "^8.0.2",
+    "jest": "^30.4.2"
+  }
+}
