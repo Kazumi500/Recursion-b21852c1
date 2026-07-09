@@ -3,17 +3,35 @@
 # Recursion-b21852c1
 
 </div>
+<div align="center">
+  <a href="https://opensource.org/licenses/MIT" target="_blank" rel="noopener">
+    <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge&logo=opensourceinitiative" alt="License: MIT" />
+  </a>
+  <a href="https://github.com/Kazumi500/Recursion-b21852c1/commits" target="_blank" rel="noopener">
+    <img src="https://img.shields.io/github/last-commit/Kazumi500/Recursion-b21852c1?style=for-the-badge&logo=github" alt="Last Commit" />
+  </a>
+  <a href="https://github.com/Kazumi500/Recursion-b21852c1" target="_blank" rel="noopener">
+    <img src="https://img.shields.io/github/repo-size/Kazumi500/Recursion-b21852c1?style=for-the-badge&logo=github" alt="Repo Size" />
+  </a>
+  <a href="https://nodejs.org" target="_blank" rel="noopener">
+    <img src="https://img.shields.io/badge/node-%3E%3D20-brightgreen?style=for-the-badge&logo=nodedotjs" alt="Node" />
+  </a>
+</div>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge&logo=opensourceinitiative)](https://opensource.org/licenses/MIT)
-[![Last Commit](https://img.shields.io/github/last-commit/Kazumi500/Recursion-b21852c1?style=for-the-badge&logo=github)](https://github.com/Kazumi500/Recursion-b21852c1/commits)
-[![Repo Size](https://img.shields.io/github/repo-size/Kazumi500/Recursion-b21852c1?style=for-the-badge&logo=github)](https://github.com/Kazumi500/Recursion-b21852c1)
-[![Node](https://img.shields.io/badge/node-%3E%3D20-brightgreen?style=for-the-badge&logo=nodedotjs)](https://nodejs.org)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Babel](https://img.shields.io/badge/Babel-F9DC3E?style=for-the-badge&logo=babel&logoColor=black)
-![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+
+ ## 🛠️ Tech Stack
+ 
+<div align="center">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest" />
+  <img src="https://img.shields.io/badge/Babel-F9DC3E?style=for-the-badge&logo=babel&logoColor=black" alt="Babel" />
+  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" />
+</div>
+
+
+---
 
 Practice recursive algorithm implementations with Fibonacci and Merge Sort in JavaScript.
 
